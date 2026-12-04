@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(63, 63, 63);
+    color: black;
+}
+
+#header {
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    height: 125px;
+    color: rgb(53, 255, 53);
+    text-align: center;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+
+#menu {
+    background-color: rgb(36, 36, 36);
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+}
+
+#menu a {
+    color: rgb(53, 255, 53);
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 20px;
+}
+
+#menu a:hover {
+    text-decoration: underline;
+}
+
+#main {
+    width: 80%;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgb(63, 63, 63);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#main h2 {
+    font-size: 30px;
+    color: rgb(53, 255, 53);
+}
+
+#main h3 {
+    font-size: 24px;
+    color: rgb(53, 255, 53);
+}
+
+#main p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: rgb(255, 255, 255);
+}
+
+#main img {
+    border-radius: 8px;
+}
+
+#main a {
+    color: rgb(53, 255, 53);
+    text-decoration: underline;
+    font-size: 18px;
+    margin: 0 20px;
+}
+
+#main a:hover {
+    color: rgb(113, 240, 113);
+}
+
+#footer {
+    width: 100%;
+    background-color: #000000;
+    color: rgb(42, 196, 42);
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
